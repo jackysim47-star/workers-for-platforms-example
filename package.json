@@ -8,12 +8,12 @@
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250922.0",
     "@types/node": "^18.0.0",
-    "@typescript-eslint/eslint-plugin": "^5.37.0",
-    "@typescript-eslint/parser": "^5.37.0",
-    "eslint": "^8.23.1",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
+    "eslint": "^10.16.0",
     "tsx": "^4.20.4",
     "typescript": "^4.8.3",
-    "wrangler": "^4.38.0"
+    "wrangler": "^4.173.1"
   },
   "dependencies": {
     "cloudflare": "^5.1.0"
